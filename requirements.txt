@@ -1,0 +1,7 @@
+jupyterlab
+ipykernel
+torch
+torchvision
+numpy
+matplotlib
+pandas
